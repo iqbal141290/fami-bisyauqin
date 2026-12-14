@@ -77,5 +77,7 @@ Saran, laporan kendala, dan usulan fitur dapat disampaikan melalui menu **Issues
 ---
 
 *Semoga Fami Bisyauqin menjadi sarana untuk menjaga kedekatan dan keistiqamahan bersama Al-Qur'an.*
+
+
 *Muhammad Iqbal*
 
