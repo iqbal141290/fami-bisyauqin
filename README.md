@@ -40,7 +40,7 @@ Fami Bisyauqin (فمي بشوق) merupakan cara mengingat pembagian bacaan Al-Qu
 4. Ikuti konfirmasi instalasi.
 5. Buka Fami Bisyauqin melalui ikon di layar utama.
 
-Aplikasi juga dapat digunakan langsung melalui browser tanpa instalasi. Tidak diperlukan akun atau login. Tautan aplikasi tersedia setelah GitHub Pages diaktifkan.
+Aplikasi juga dapat digunakan langsung melalui browser tanpa instalasi. Tidak diperlukan akun atau login.
 
 ## Cara penggunaan
 
